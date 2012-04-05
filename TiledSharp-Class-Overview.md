@@ -33,10 +33,11 @@ __TiledList__ is a [KeyedCollection] which stores lists of the principal TiledSh
 __PropertyDict__ is a [Dictionary] with some nullable value support. It is used to store properties for various TiledSharp classes.
 
 [Map]: Map
-[TiledList]: TiledList
 [Tileset]: Tileset
 [Layer]: Layer
 [MapObjectGroup]: MapObjectGroup
 [MapObject]: MapObject
+[TiledList]: TiledList
+[PropertyDict]: PropertyDict
 [KeyedCollection]: http://msdn.microsoft.com/en-us/library/ms132438(v=vs.80).aspx
 [Dictionary]: http://msdn.microsoft.com/en-us/library/xfhwa508(v=vs.80).aspx
