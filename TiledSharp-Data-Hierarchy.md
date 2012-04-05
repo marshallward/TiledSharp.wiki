@@ -2,17 +2,17 @@ Listing of all TiledSharp fields inside a [Map][] object, along with a brief des
 
 * __map.version__ : TMX version
 * __map.orientation__ : Map grid orientation
-* __map.width__ : Width of map in tiles
-* __map.height__ : Height of map in tiles
-* __map tileWidth__ : Width of (smallest) tiles in pixels
-* __map.tileHeight__ : Height of (smallest) tiles in pixels
+* __map.width__ : Tile count of map width
+* __map.height__ : Tile count of map height
+* __map tileWidth__ : Pixel width of (smallest) tiles
+* __map.tileHeight__ : Pixel height of (smallest) tiles
 * __map.tileset__ : List of tilesets
     * __map.tileset[ ].firstGid__ : Global tile ID of first tile in set
     * __map.tileset[ ].name__ : Tileset name
-    * __map.tileset[ ].tileWidth__ : Tile width in pixels
-    * __map.tileset[ ].tileHeight__ : Tile height in pixels
-    * __map.tileset[ ].spacing__ : Image tile spacing in pixels
-    * __map.tileset[ ].margin__ : Image border thickness in pixels
+    * __map.tileset[ ].tileWidth__ : Pixel tile width
+    * __map.tileset[ ].tileHeight__ : Pixel tile height
+    * __map.tileset[ ].spacing__ : Pixel spacing between image tiles
+    * __map.tileset[ ].margin__ : Pixel border thickness of image
     * __map.tileset[ ].image__ : Image object
         * __map.tileset[ ].image.source__ : Image reference path
         * __map.tileset[ ].image.trans__ : Image transparency color
@@ -41,8 +41,8 @@ Listing of all TiledSharp fields inside a [Map][] object, along with a brief des
         * __map.objectgroup[ ].obj[ ].type__ : User-defined object type
         * __map.objectgroup[ ].obj[ ].x__ : 
         * __map.objectgroup[ ].obj[ ].y__ : 
-        * __map.objectgroup[ ].obj[ ].width__ : Object width in pixels
-        * __map.objectgroup[ ].obj[ ].height__ : Object height in pixels
+        * __map.objectgroup[ ].obj[ ].width__ : Pixel object width
+        * __map.objectgroup[ ].obj[ ].height__ : Pixel object height
         * __map.objectgroup[ ].obj[ ].points__ : List of polygon/polyline point tuples
         * __map.objectgroup[ ].obj[ ].property__ : Object properties
     * __map.objectgroup[ ].property__ : ObjectGroup properties
