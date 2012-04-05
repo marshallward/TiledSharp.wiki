@@ -4,7 +4,7 @@ This is an overview of the classes and data types used by TiledSharp.
 
 ## [Map][] ##
 
-__Map__ is an abstraction of a TMX file and its associated data. It contains basic information about the map, such as the size in pixels or tile count, as well as the principal TMX data ([Tileset], [Layer], [MapObjectGroup], [MapObject]), which are organized into [TiledLists][TiledList].
+__Map__ is an abstraction of a TMX file and its associated data. It contains basic information about the map, such as the map size (in tiles) or the tile size (in pixels). It also contains the principal TMX data elements ([Tileset], [Layer], [MapObjectGroup], [MapObject]), which are organized into [TiledLists][TiledList].
 
 ## [Tileset][] ##
 
