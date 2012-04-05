@@ -16,7 +16,7 @@ __Layer__ objects describe the tile map as a list, where each element contains a
 
 ## [MapObjectGroup][] ##
 
-__MapObjectGroup__ objects contain information about "object layers", where each layer contains collections of various Tiled Objects.
+__MapObjectGroup__ objects contain information about the Tiled "object layers". Object groups allow for organization of objects into separate layers.
 
 ## [MapObject][] ##
 
