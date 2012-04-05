@@ -1,12 +1,10 @@
 This is an overview of the classes and data types used by TiledSharp.
 
+# Principal classes
+
 ## [Map][] ##
 
 __Map__ is an abstraction of a TMX file and its associated data. 
-
-## [TiledList][] ##
-
-__TiledList__ is a [KeyedCollection] which stores lists of the principal TiledSharp classes ([Tileset][], [Layer][], [MapObjectGroup][], [MapObject][]).
 
 ## [Tileset][] ##
 
@@ -15,6 +13,12 @@ __TiledList__ is a [KeyedCollection] which stores lists of the principal TiledSh
 ## [MapObjectGroup][] ##
 
 ## [MapObject][] ##
+
+# Supplemental classes and structures
+
+## [TiledList][] ##
+
+__TiledList__ is a [KeyedCollection] which stores lists of the principal TiledSharp classes ([Tileset][], [Layer][], [MapObjectGroup][], [MapObject][]).
 
 [Map]: map
 [TiledList]: tiledlist
