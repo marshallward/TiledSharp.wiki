@@ -9,15 +9,15 @@ Listing of all TiledSharp fields inside a [Map][] object
 * __map.tileset__ : List of tilesets
     * __map.tileset[ ].firstGid__ : Global tile ID of first tile in set
     * __map.tileset[ ].name__ : Tileset name
-    * __map.tileset[ ].tileWidth__ : 
-    * __map.tileset[ ].tileHeight__ : 
+    * __map.tileset[ ].tileWidth__ : Tile width in pixels
+    * __map.tileset[ ].tileHeight__ : Tile height in pixels
     * __map.tileset[ ].spacing__ : Image tile spacing in pixels
     * __map.tileset[ ].margin__ : Image border thickness in pixels
     * __map.tileset[ ].image__ : Image object
         * __map.tileset[ ].image.source__ : Image reference path
         * __map.tileset[ ].image.trans__ : Image transparency color
-    * __map.tileset[ ].property__ :
-    * __map.tileset[ ].tile__ : 
+    * __map.tileset[ ].property__ : Tileset properties
+    * __map.tileset[ ].tile__ : Individual tile properties
 * __map.layer__ : List of map layers
     * __map.layer[ ].name__ : Layer name
     * __map.layer[ ].opacity__ : Layer alpha
