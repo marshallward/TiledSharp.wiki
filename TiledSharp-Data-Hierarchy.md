@@ -1,9 +1,7 @@
-This is a list of all the variables saved in the Map class of TiledSharp.
-
-_Currently just a rough draft_
+Listing of all TiledSharp fields inside a [Map][] object
 
 * __map.version__ : TMX version
-* __map.orientation__ : Map grid orientation (either orthogonal or isometric)
+* __map.orientation__ : Map grid orientation
 * __map.width__ : Width of map in tiles
 * __map.height__ : Height of map in tiles
 * __map tileWidth__ : Width of (smallest) tiles in pixels
@@ -13,39 +11,41 @@ _Currently just a rough draft_
     * __map.tileset[ ].name__ : Tileset name
     * __map.tileset[ ].tileWidth__ : 
     * __map.tileset[ ].tileHeight__ : 
-    * __map.tileset[ ].spacing__ : 
-    * __map.tileset[ ].margin__ :
-    * __map.tileset[ ].image__ :
-        * __map.tileset[ ].image.source__
-        * __map.tileset[ ].image.trans__
+    * __map.tileset[ ].spacing__ : Image tile spacing in pixels
+    * __map.tileset[ ].margin__ : Image border thickness in pixels
+    * __map.tileset[ ].image__ : Image object
+        * __map.tileset[ ].image.source__ : Image reference path
+        * __map.tileset[ ].image.trans__ : Image transparency color
     * __map.tileset[ ].property__ :
-    * __map.tileset[ ].tile__ :
+    * __map.tileset[ ].tile__ : 
 * __map.layer__ : List of map layers
-    * __map.layer[ ].name__ :
-    * __map.layer[ ].opacity__ :
-    * __map.layer[ ].visible__ :
-    * __map.layer[ ].tiles__ :
-        * __map.layer[ ].tiles.gid__ :
-        * __map.layer[ ].tiles.x__ :
-        * __map.layer[ ].tiles.y__ :
-        * __map.layer[ ].hflip__ :
-        * __map.layer[ ].vflip__ :
-        * __map.layer[ ].dflip__ :
-    * __map.layer[ ].property__ :
+    * __map.layer[ ].name__ : Layer name
+    * __map.layer[ ].opacity__ : Layer alpha
+    * __map.layer[ ].visible__ : Layer display
+    * __map.layer[ ].tiles__ : List of layer map tiles
+        * __map.layer[ ].tiles.gid__ : global tile ID
+        * __map.layer[ ].tiles.x__ : horizontal map index
+        * __map.layer[ ].tiles.y__ : vertical map index
+        * __map.layer[ ].hflip__ : Horizontal tile flip
+        * __map.layer[ ].vflip__ : Vertical tile flip
+        * __map.layer[ ].dflip__ : Diagonal flip
+    * __map.layer[ ].property__ : Layer properties
 * __map.objectgroup__ : List of object layers
-    * __map.objectgroup[ ].name__ :
-    * __map.objectgroup[ ].color__ :
-    * __map.objectgroup[ ].opacity__ :
-    * __map.objectgroup[ ].visible__ :
-    * __map.objectgroup[ ].obj__ :
-        * __map.objectgroup[ ].obj[ ].name__ :
-        * __map.objectgroup[ ].obj[ ].objType__ :
-        * __map.objectgroup[ ].obj[ ].type__ :
-        * __map.objectgroup[ ].obj[ ].x__ :
-        * __map.objectgroup[ ].obj[ ].y__ :
-        * __map.objectgroup[ ].obj[ ].width__ :
-        * __map.objectgroup[ ].obj[ ].height__ :
-        * __map.objectgroup[ ].obj[ ].points__ :
-        * __map.objectgroup[ ].obj[ ].property__ :
-    * __map.objectgroup[ ].property__ :
-* __map.property__ : Dictionary of properties
+    * __map.objectgroup[ ].name__ : ObjectGroup layer name
+    * __map.objectgroup[ ].color__ : ObjectGroup colors
+    * __map.objectgroup[ ].opacity__ : ObjectGroup alpha
+    * __map.objectgroup[ ].visible__ : ObjectGroup layer display
+    * __map.objectgroup[ ].obj__ : List of ObjectGroup objects
+        * __map.objectgroup[ ].obj[ ].name__ : Object name
+        * __map.objectgroup[ ].obj[ ].objType__ : Tiled object type
+        * __map.objectgroup[ ].obj[ ].type__ : User-defined object type
+        * __map.objectgroup[ ].obj[ ].x__ : 
+        * __map.objectgroup[ ].obj[ ].y__ : 
+        * __map.objectgroup[ ].obj[ ].width__ : Object width in pixels
+        * __map.objectgroup[ ].obj[ ].height__ : Object height in pixels
+        * __map.objectgroup[ ].obj[ ].points__ : List of polygon/polyline point tuples
+        * __map.objectgroup[ ].obj[ ].property__ : Object properties
+    * __map.objectgroup[ ].property__ : ObjectGroup properties
+* __map.property__ : Map properties
+
+[Map]: Map
