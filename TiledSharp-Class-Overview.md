@@ -39,4 +39,4 @@ __PropertyDict__ is a [Dictionary] with some nullable value support. It is used 
 [MapObjectGroup]: MapObjectGroup
 [MapObject]: MapObject
 [KeyedCollection]: http://msdn.microsoft.com/en-us/library/ms132438(v=vs.80).aspx
-[PropertyDict]: http://msdn.microsoft.com/en-us/library/xfhwa508(v=vs.80).aspx
+[Dictionary]: http://msdn.microsoft.com/en-us/library/xfhwa508(v=vs.80).aspx
