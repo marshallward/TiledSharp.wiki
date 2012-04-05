@@ -1,4 +1,4 @@
-__TiledList__ is a [KeyedCollection] which stores lists of the principal TiledSharp classes. TiledLists are accessible by either their names or by index. For example, if the tileset with name `"trees"` is the third TMX tileset, then it can be accessed by either of the following instructions:
+__TiledList__ is a [KeyedCollection] which stores lists of the principal TiledSharp classes ([Tileset], [Layer], [MapObjectGroup], [MapObject]). TiledLists are accessible by either their names or by index. For example, if the tileset with name `"trees"` is the third TMX tileset, then it can be accessed by either of the following instructions:
 
 ```csharp
 trees = map.tileset["trees"];
@@ -38,3 +38,5 @@ or by index
 bushes1 = map.layer[3];
 bushes2 = map.layer[4];
 ```
+
+[KeyedCollection]: http://msdn.microsoft.com/en-us/library/ms132438(v=vs.80).aspx
