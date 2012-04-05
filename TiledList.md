@@ -7,7 +7,7 @@ trees = map.tileset[2];
 
 ### Duplicate entries ###
 
-The Tiled map editor does not enforce unique names for layers, tilesets or objects. If two TiledList items have the same name, the second is appended with a counter. If the name `"myLayer"` appears three times in the TMX file, then the TiledSharp names (or keys) are `"myLayer"`, `"myLayer 1"`, and `"myLayer 2"`. 
+The Tiled map editor does not enforce unique names for layers, tilesets or objects. If two TiledList items have the same name, then TiledSharp appends a space-separated counter to the names of the duplicates. For example, if the name `"myLayer"` appears three times in a TMX file, then the corresponding TiledSharp names (or keys) are `"myLayer"`, `"myLayer 1"`, and `"myLayer 2"`. 
 
 For a more specific example, consider a TMX file containing the following layers:
 
