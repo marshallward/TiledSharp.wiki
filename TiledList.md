@@ -40,3 +40,8 @@ bushes2 = map.layer[4];
 ```
 
 [KeyedCollection]: http://msdn.microsoft.com/en-us/library/ms132438(v=vs.80).aspx
+[Map]: Map
+[Tileset]: Tileset
+[Layer]: Layer
+[MapObjectGroup]: MapObjectGroup
+[MapObject]: MapObject
