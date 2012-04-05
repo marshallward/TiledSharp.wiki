@@ -2,51 +2,50 @@ This is a list of all the variables saved in the Map class of TiledSharp.
 
 _Currently just a rough draft_
 
-* `map.version`: TMX version (usually 1.0)
-* `map.orientation`: Map orientation type (either orthogonal or isometric)
-* `map.width`: Map width in tiles
-* `map.height`: Map height in tiles
-* `map tilewidth`: Pixel width of (smallest) tiles
-* `map.tileheight`: Pixel height of (smallest) tiles
-* `map.tilest`: List of map tilesets
-  * `map.tileset.source`: Tile source, either a reference or path to an image, or to a TSX file
-  * `map.tileset.firstgid`: (optional) Global tile ID of the first tile (Not required for TSX files)
-  * `map.tileset.name`: Tileset name
-  * `map.tileset.tilewidth`: (optional)
-  * `map.tileset.tileheight`: (optional)
-  * `map.tileset.spacing`
-  * `map.tileset.margin`
-  * `map.tileset.image`
-    * `map.tileset.image.source`
-    * `map.tileset.image.trans`
-  * `map.tileset.property`
-  * `map.tileset.tile`
-* `map.layer`: List of map layers
-  * `map.layer.name`
-  * `map.layer.opacity`
-  * `map.layer.visible`
-  * `map.layer.tiles`
-    * `map.layer.tiles.gid`
-    * `map.layer.tiles.x`
-    * `map.layer.tiles.y`
-    * `map.layer.hflip`
-    * `map.layer.vflip`
-    * `map.layer.dflip`
-  * `map.layer.property`
-* `map.objectgroup`: List of object layers
-  * `map.objectgroup.name`
-  * `map.objectgroup.color`
-  * `map.objectgroup.opacity`
-  * `map.objectgroup.visible`
-  * `map.objectgroup.obj`
-    * `map.objectgroup.obj.name`
-    * `map.objectgroup.obj.objType`
-    * `map.objectgroup.obj.type`
-    * `map.objectgroup.obj.x`
-    * `map.objectgroup.obj.y`
-    * `map.objectgroup.obj.width`
-    * `map.objectgroup.obj.height`
-    * `map.objectgroup.obj.points`
-    * `map.objectgroup.obj.property`
-  * `map.objectgroup.property`
-* `map.property`: Dictionary of properties
+* __map.version__ : TMX version (usually 1.0)
+* __map.orientation__ : Map grid orientation (either orthogonal or isometric)
+* __map.width__ : Map width in tiles
+* __map.height__ : Map height in tiles
+* __map tileWidth__ : Pixel width of (smallest) tiles
+* __map.tileHeight__ : Pixel height of (smallest) tiles
+* __map.tileset__ : List of map tilesets
+    * __map.tileset.firstGid__ : Global tile ID of first tile in set
+    * __map.tileset.name__ : Tileset name
+    * __map.tileset.tileWidth__ :
+    * __map.tileset.tileHeight__ : 
+    * __map.tileset.spacing__ : 
+    * __map.tileset.margin__ :
+    * __map.tileset.image__ :
+        * __map.tileset.image.source__
+        * __map.tileset.image.trans__
+    * __map.tileset.property__ :
+    * __map.tileset.tile__ :
+* __map.layer__ : List of map layers
+    * __map.layer.name__ :
+    * __map.layer.opacity__ :
+    * __map.layer.visible__ :
+    * __map.layer.tiles__ :
+        * __map.layer.tiles.gid__ :
+        * __map.layer.tiles.x__ :
+        * __map.layer.tiles.y__ :
+        * __map.layer.hflip__ :
+        * __map.layer.vflip__ :
+        * __map.layer.dflip__ :
+    * __map.layer.property__ :
+* __map.objectgroup__ : List of object layers
+    * __map.objectgroup.name__ :
+    * __map.objectgroup.color__ :
+    * __map.objectgroup.opacity__ :
+    * __map.objectgroup.visible__ :
+    * __map.objectgroup.obj__ :
+        * __map.objectgroup.obj.name__ :
+        * __map.objectgroup.obj.objType__ :
+        * __map.objectgroup.obj.type__ :
+        * __map.objectgroup.obj.x__ :
+        * __map.objectgroup.obj.y__ :
+        * __map.objectgroup.obj.width__ :
+        * __map.objectgroup.obj.height__ :
+        * __map.objectgroup.obj.points__ :
+        * __map.objectgroup.obj.property__ :
+    * __map.objectgroup.property__ :
+* __map.property__ : Dictionary of properties
