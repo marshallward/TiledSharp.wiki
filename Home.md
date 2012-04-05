@@ -1,6 +1,7 @@
-For a brief description of the basic TiledSharp classes, please read the [TiledSharp Class Overview].
+* [Quick Start Guide]
+* [TiledSharp Class Overview]
+* [TiledSharp Data Hierarchy]
 
-For a complete listing of all of the TiledSharp data fields, see the [TiledSharp Data Hierarchy]
-
+[Quick Start Guide]: wiki/Quick-Start-Guide
 [TiledSharp Class Overview]: wiki/TiledSharp-Class-Overview
 [TiledSharp Data Hierarchy]: wiki/TiledSharp-Data-Hierarchy
