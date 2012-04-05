@@ -1,4 +1,4 @@
-Listing of all TiledSharp fields inside a [Map][] object
+Listing of all TiledSharp fields inside a [Map][] object, along with a brief description.
 
 * __map.version__ : TMX version
 * __map.orientation__ : Map grid orientation
