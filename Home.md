@@ -1,3 +1,5 @@
-TiledSharp documentation is in very early stages.
+## Pages ##
 
-[TiledSharp Map class data hierarchy](https://github.com/marshallward/TiledSharp/wiki/Tiled-Map-Class)
+[An overview of the TiledSharp classes](TiledSharp-Class-Overview)
+
+[TiledSharp Map class data hierarchy](Tiled-Map-Class)
