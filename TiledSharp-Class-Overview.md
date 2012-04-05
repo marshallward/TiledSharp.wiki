@@ -28,9 +28,15 @@ __MapObject__ objects contain detailed information about the various Tiled objec
 
 __TiledList__ is a [KeyedCollection] which stores lists of the principal TiledSharp classes. TiledLists are accessible by either their names or by index.
 
+## [PropertyDict][] ##
+
+__PropertyDict__ is a [Dictionary] with some nullable value support. It is used to store properties for various TiledSharp classes.
+
 [Map]: Map
 [TiledList]: TiledList
 [Tileset]: Tileset
 [Layer]: Layer
 [MapObjectGroup]: MapObjectGroup
 [MapObject]: MapObject
+[KeyedCollection]: http://msdn.microsoft.com/en-us/library/ms132438(v=vs.80).aspx
+[PropertyDict]: http://msdn.microsoft.com/en-us/library/xfhwa508(v=vs.80).aspx
