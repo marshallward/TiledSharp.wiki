@@ -1,4 +1,3 @@
-## Tileset ##
 * __Name__: Name of tileset
   * type: `string`
 * __source__: Tilemap source; reference to either an image or a TSX file
