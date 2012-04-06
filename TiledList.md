@@ -1,4 +1,8 @@
-__TiledList__ is a [KeyedCollection] which stores lists of the principal TiledSharp classes ([Tileset], [Layer], [MapObjectGroup], [MapObject]). TiledLists are accessible by either their names or by index. For example, if the tileset with name `"trees"` is the third TMX tileset, then it can be accessed by either of the following instructions:
+__TiledList__ is a [KeyedCollection] which stores lists of the principal
+TiledSharp classes ([Tileset], [Layer], [MapObjectGroup], [MapObject]).
+TiledLists are accessible by either their names or by index. For example, if
+the tileset with name `"trees"` is the third TMX tileset, then it can be
+accessed by either of the following instructions:
 
 ```csharp
 trees = map.tileset["trees"];
@@ -7,9 +11,14 @@ trees = map.tileset[2];
 
 ### Duplicate entries ###
 
-The Tiled map editor does not enforce unique names for layers, tilesets or objects. If two TiledList items have the same name, then TiledSharp appends a space-separated counter to the names of the duplicates. For example, if the name `"myLayer"` appears three times in a TMX file, then the corresponding TiledSharp names (or keys) are `"myLayer"`, `"myLayer 1"`, and `"myLayer 2"`. 
+The Tiled map editor does not enforce unique names for layers, tilesets or
+objects. If two TiledList items have the same name, then TiledSharp appends a
+space-separated counter to the names of the duplicates. For example, if the
+name `"myLayer"` appears three times in a TMX file, then the corresponding
+TiledSharp names (or keys) are `"myLayer"`, `"myLayer 1"`, and `"myLayer 2"`. 
 
-For a more specific example, consider a TMX file containing the following layers:
+For a more specific example, consider a TMX file containing the following
+layers:
 
 ```html
 <layer name="water">

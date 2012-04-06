@@ -1,4 +1,5 @@
-Listing of all TiledSharp fields inside a [Map][] object, along with a brief description.
+Listing of all TiledSharp fields inside a [Map][] object, along with a brief
+description.
 
 * __map.version__ : TMX version
 * __map.orientation__ : Map grid orientation
@@ -43,7 +44,7 @@ Listing of all TiledSharp fields inside a [Map][] object, along with a brief des
         * __map.objectgroup[ ].obj[ ].y__ : 
         * __map.objectgroup[ ].obj[ ].width__ : Pixel object width
         * __map.objectgroup[ ].obj[ ].height__ : Pixel object height
-        * __map.objectgroup[ ].obj[ ].points__ : List of polygon/polyline point tuples
+        * __map.objectgroup[ ].obj[ ].points__ : List of poly(gon|line) points
         * __map.objectgroup[ ].obj[ ].property__ : Object properties
     * __map.objectgroup[ ].property__ : ObjectGroup properties
 * __map.property__ : Map properties
