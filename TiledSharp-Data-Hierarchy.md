@@ -1,4 +1,6 @@
-Listing of all TiledSharp fields inside a [Map][] object, along with a brief
+_This documentation is out of date, will update soon..._
+
+Listing of all TiledSharp fields inside a [Map] object, along with a brief
 description.
 
 * __map.version__ : TMX version
