@@ -5,17 +5,17 @@ the tileset with name `"trees"` is the third TMX tileset, then it can be
 accessed by either of the following instructions:
 
 ```csharp
-trees = map.tileset["trees"];
-trees = map.tileset[2];
+trees = map.Tileset["trees"];
+trees = map.Tileset[2];
 ```
 
 ### Duplicate entries ###
 
 The Tiled map editor does not enforce unique names for layers, tilesets or
 objects. If two TiledList items have the same name, then TiledSharp appends a
-space-separated counter to the names of the duplicates. For example, if the
-name `"myLayer"` appears three times in a TMX file, then the corresponding
-TiledSharp names (or keys) are `"myLayer"`, `"myLayer 1"`, and `"myLayer 2"`. 
+counter to the names of the duplicates. For example, if the name `"myLayer"`
+appears three times in a TMX file, then the corresponding TiledSharp names
+(or keys) are `"myLayer"`, `"myLayer1"`, and `"myLayer2"`. 
 
 For a more specific example, consider a TMX file containing the following
 layers:
@@ -34,8 +34,8 @@ then the layer data can be accessed by name or by index:
   water = map.layer["water"];
  bushes = map.layer["bushes"];
   trees = map.layer["trees"];
-bushes1 = map.layer["bushes 1"];
-bushes2 = map.layer["bushes 2"];
+bushes1 = map.layer["bushes1"];
+bushes2 = map.layer["bushes2"];
 ```
 
 or by index
