@@ -1,3 +1,5 @@
+_This documentation is out of date, bear with me..._ 
+
 * __version__: Version of TMX format
   * type: `string`
 * __orientation__: Tiled grid orientation
