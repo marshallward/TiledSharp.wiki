@@ -1,5 +1,5 @@
 __TmxList__ is a [KeyedCollection] which stores lists of the principal
-TiledSharp classes ([Tileset], [Layer], [MapObjectGroup], [MapObject]).
+TiledSharp objects ([Tileset], [Layer], [MapObjectGroup], [MapObject]).
 TiledLists are accessible by either their names or by index. For example, if
 the tileset with name `"trees"` is the third TMX tileset, then it can be
 accessed by either of the following instructions:
