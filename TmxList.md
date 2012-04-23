@@ -50,7 +50,6 @@ bushes2 = map.Layers[4];
 ```
 
 [KeyedCollection]: http://msdn.microsoft.com/en-us/library/ms132438(v=vs.80).aspx
-[TmxMap]: TmxMap
 [TmxTileset]: TmxTileset
 [TmxLayer]: TmxLayer
 [TmxObjectGroup]: TmxObjectGroup
