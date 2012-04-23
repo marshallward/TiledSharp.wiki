@@ -51,4 +51,4 @@ description.
     * __map.objectgroup[ ].property__ : ObjectGroup properties
 * __map.property__ : Map properties
 
-[Map]: Map
+[TmxMap]: TmxMap
