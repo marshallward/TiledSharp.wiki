@@ -12,11 +12,11 @@ _This documentation is out of date, will update it soon..._
   * type: `int`
 * __TileHeight__: Tile height in pixels
   * type: `int`
-* __Tileset__: List of map tilesets
-  * type: `TiledList` of `Tileset`
-* __Layer__: List of map layers
-  * type: `TiledList` of `Layer`
-* __ObjectGroup__: List of map object groups (i.e. object layers)
-  * type: `TiledList` of `MapObjectGroup`
-* __Property__: Dictionary of map properties
+* __Tilesets__: List of map tilesets
+  * type: `TmxList` of `TmxTileset`
+* __Layers__: List of map layers
+  * type: `TmxList` of `TmxLayer`
+* __ObjectGroups__: List of map object groups (i.e. object layers)
+  * type: `TmxList` of `TmxObjectGroup`
+* __Properties__: Dictionary of map properties
   * type: `PropertyDict`
