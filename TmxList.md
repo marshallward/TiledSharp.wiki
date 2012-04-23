@@ -12,10 +12,10 @@ trees = map.Tileset[2];
 ### Duplicate entries ###
 
 The Tiled map editor does not enforce unique names for layers, tilesets or
-objects. If two TiledList items have the same name, then TiledSharp appends a
+objects. If two TmxList items have the same name, then TiledSharp appends a
 counter to the names of the duplicates. For example, if the name `"myLayer"`
-appears three times in a TMX file, then the corresponding TiledSharp names
-(or keys) are `"myLayer"`, `"myLayer1"`, and `"myLayer2"`. 
+appears three times in a TMX file, then the corresponding TiledSharp names (or
+keys) are `"myLayer"`, `"myLayer1"`, and `"myLayer2"`. 
 
 For a more specific example, consider a TMX file containing the following
 layers:
@@ -31,21 +31,21 @@ layers:
 then the layer data can be accessed by name or by index:
 
 ```csharp
-  water = map.layer["water"];
- bushes = map.layer["bushes"];
-  trees = map.layer["trees"];
-bushes1 = map.layer["bushes1"];
-bushes2 = map.layer["bushes2"];
+  water = map.Layer["water"];
+ bushes = map.Layer["bushes"];
+  trees = map.Layer["trees"];
+bushes1 = map.Layer["bushes1"];
+bushes2 = map.Layer["bushes2"];
 ```
 
 or by index
 
 ```csharp
-  water = map.layer[0];
- bushes = map.layer[1];
-  trees = map.layer[2];
-bushes1 = map.layer[3];
-bushes2 = map.layer[4];
+  water = map.Layer[0];
+ bushes = map.Layer[1];
+  trees = map.Layer[2];
+bushes1 = map.Layer[3];
+bushes2 = map.Layer[4];
 ```
 
 [KeyedCollection]: http://msdn.microsoft.com/en-us/library/ms132438(v=vs.80).aspx
