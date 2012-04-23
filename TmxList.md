@@ -5,8 +5,8 @@ the tileset with name `"trees"` is the third TMX tileset, then it can be
 accessed by either of the following instructions:
 
 ```csharp
-trees = map.Tileset["trees"];
-trees = map.Tileset[2];
+trees = map.Tilesets["trees"];
+trees = map.Tilesets[2];
 ```
 
 ### Duplicate entries ###
@@ -31,21 +31,21 @@ layers:
 then the layer data can be accessed by name or by index:
 
 ```csharp
-  water = map.Layer["water"];
- bushes = map.Layer["bushes"];
-  trees = map.Layer["trees"];
-bushes1 = map.Layer["bushes1"];
-bushes2 = map.Layer["bushes2"];
+  water = map.Layers["water"];
+ bushes = map.Layers["bushes"];
+  trees = map.Layers["trees"];
+bushes1 = map.Layers["bushes1"];
+bushes2 = map.Layers["bushes2"];
 ```
 
 or by index
 
 ```csharp
-  water = map.Layer[0];
- bushes = map.Layer[1];
-  trees = map.Layer[2];
-bushes1 = map.Layer[3];
-bushes2 = map.Layer[4];
+  water = map.Layers[0];
+ bushes = map.Layers[1];
+  trees = map.Layers[2];
+bushes1 = map.Layers[3];
+bushes2 = map.Layers[4];
 ```
 
 [KeyedCollection]: http://msdn.microsoft.com/en-us/library/ms132438(v=vs.80).aspx
