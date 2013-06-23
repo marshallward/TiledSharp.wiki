@@ -49,6 +49,8 @@ bushes1 = map.Layers[3];
 bushes2 = map.Layers[4];
 ```
 
+The most pathological case occurs when the label name already exists as a separate entry, such as `bushes`, `bushes`, and `bushes1`. This case is not currently supported, and will create index collisions.
+
 [KeyedCollection]: http://msdn.microsoft.com/en-us/library/ms132438.aspx
 [TmxTileset]: TmxTileset
 [TmxLayer]: TmxLayer
