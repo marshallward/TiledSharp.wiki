@@ -49,7 +49,7 @@ bushes1 = map.Layers[3];
 bushes2 = map.Layers[4];
 ```
 
-The most pathological case occurs when the label name already exists as a separate entry, such as `bushes`, `bushes`, and `bushes1`. This case is not currently supported, and will cause index collisions.
+The most pathological case occurs when the label name already exists as a separate entry, such as `bushes`, `bushes`, and `bushes1`. These are resolved by inserting successive underscores between the name and the distinguishing index. For example, if `bushes` and `bushes1` exist, then successive `bushes` entries will be `bushes_1`, `bushes__1`, and so on. But the actual rules are difficult to summarize. Duplicate label names are best avoided if at all possible.
 
 [KeyedCollection]: http://msdn.microsoft.com/en-us/library/ms132438.aspx
 [TmxTileset]: TmxTileset
