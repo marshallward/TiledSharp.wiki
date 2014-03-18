@@ -16,7 +16,7 @@ description.
     * __map.Tilesets[ ].TileHeight__ : Pixel tile height
     * __map.Tilesets[ ].Spacing__ : Pixel spacing between image tiles
     * __map.Tilesets[ ].Margin__ : Pixel border thickness of image
-    * __map.Tilesets[ ].Tmage__ : Image object
+    * __map.Tilesets[ ].Image__ : Image object
         * __map.Tilesets[ ].Image.Source__ : Image reference path
         * __map.Tilesets[ ].Image.Trans__ : Image transparency color
         * __map.Tilesets[ ].Image.Width__ : Pixel image width
