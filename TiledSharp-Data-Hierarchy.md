@@ -22,6 +22,7 @@ description.
         * __map.Tilesets[ ].Image.Width__ : Pixel image width
         * __map.Tilesets[ ].Image.Height__ : Pixel image height
     * __map.Tilesets[ ].Tiles__ : Individual tile properties
+        * __map.Tilesets[ ].Tiles[ ].ObjectGroups__ : Object layer for that tile (see below)
     * __map.Tilesets[ ].Properties__ : Tileset properties
 * __map.Layers__ : List of map layers
     * __map.Layers[ ].Name__ : Layer name
